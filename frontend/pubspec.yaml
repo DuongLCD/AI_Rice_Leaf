@@ -1,0 +1,47 @@
+name: ai_rice_leaf
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  geolocator: ^10.1.0
+  geocoding: ^2.1.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.2.2
+  webview_flutter: ^4.7.0
+  url_launcher: ^6.2.5
+  image: ^4.2.0
+  image_picker: ^1.1.2
+  provider: ^6.1.2
+  fl_chart: ^0.68.0
+  intl: ^0.19.0
+  flutter_slidable: ^4.0.3
+  pytorch_lite: ^4.0.0
+  shelf_static: ^1.1.3
+
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.6
+
+flutter:
+  uses-material-design: true
+  assets:
+  - assets/img/
+  - assets/cnn/rice_resnet50_mobile_v4.ptl
+  - assets/cnn/labels.txt
+  - assets/weather_card/
+  - assets/test/
+

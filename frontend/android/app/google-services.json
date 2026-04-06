@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "680861348092",
+    "project_id": "datn-b3d52",
+    "storage_bucket": "datn-b3d52.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:680861348092:android:2f8224f4bdf27b061f6779",
+        "android_client_info": {
+          "package_name": "com.example.ai_rice_leaf"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlzlibnBpnE925f7bi3xtUKZjUwh85sMA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

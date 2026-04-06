@@ -1,0 +1,11 @@
+# Local secret and environment files
+.env
+*.env
+backend/firebase-service-account.json
+
+# Generated files and build outputs
+build/
+**/build/
+.DS_Store
+.vscode/
+.idea/

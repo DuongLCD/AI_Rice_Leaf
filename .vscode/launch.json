@@ -1,0 +1,39 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Backend (Dart / Shelf)",
+      "type": "dart",
+      "request": "launch",
+      "program": "bin/server.dart",
+      "cwd": "backend",
+      "env": {
+        "ENV": "dev"
+      }
+    },
+    {
+      "name": "Frontend (Flutter Debug)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "frontend",
+      "program": "lib/main.dart",
+      "flutterMode": "debug"
+    },
+    {
+      "name": "Frontend (Flutter Profile)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "frontend",
+      "program": "lib/main.dart",
+      "flutterMode": "profile"
+    },
+    {
+      "name": "Frontend (Flutter Release)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "frontend",
+      "program": "lib/main.dart",
+      "flutterMode": "release"
+    }
+  ]
+}
